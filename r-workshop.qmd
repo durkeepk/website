@@ -58,6 +58,33 @@ r-workshop-1/
 
 Open `R-Workshop-1.Rproj` as before, then open `workshop2_student.qmd` from RStudio's **Files** pane. If you put the file anywhere else, it won't find the data.
 
-## Workshop 3
+## Workshop 3: A Research Workflow from Start to Finish
 
-Coming soon.
+Two files this time: the workbook, and a new dataset it uses.
+
+::: {.lab-apply}
+[Download the Workshop 3 workbook (.qmd)](files/r-workshop/workshop3_student.qmd){.btn-apply download="workshop3_student.qmd"}
+:::
+
+::: {.lab-apply}
+[Download the Workshop 3 dataset (.csv)](files/r-workshop/workshop3_campus_survey.csv){.btn-apply download="workshop3_campus_survey.csv"}
+:::
+
+They go in different places. The workbook sits in the `r-workshop-1` folder with
+the others; the dataset goes inside the `data` folder, next to the Workshop 1
+survey:
+
+``` text
+r-workshop-1/
+├── R-Workshop-1.Rproj
+├── workshop1_student.qmd
+├── workshop2_student.qmd
+├── workshop3_student.qmd              ← the new workbook
+└── data/
+    ├── workshop1_survey.csv
+    └── workshop3_campus_survey.csv    ← the new dataset
+```
+
+Open `R-Workshop-1.Rproj` first, as always, then open `workshop3_student.qmd`
+from the **Files** pane. If the dataset ends up anywhere other than `data/`, the
+workbook won't find it.

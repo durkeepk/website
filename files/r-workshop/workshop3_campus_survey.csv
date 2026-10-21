@@ -1,0 +1,201 @@
+"id","age","gender","year_in_school","first_generation","study_hours_week","belonging_1","belonging_2","belonging_3","belonging_4","social_confidence"
+"S001",20,"Woman (cisgender)","Second year","No",14.6,3,2,1,3,3.2
+"S002",19,"Man (cisgender)","Second year","No",20,4,3,4,,4.8
+"S003",19,"Transgender man","Third year","No",11.4,4,3,4,4,3.2
+"S004",23,"Non-binary","Third year","Yes",9.4,,1,1,1,2.4
+"S005",,"Man (cisgender)","First year","Prefer not to answer",15.1,2,3,3,3,3.9
+"S006",20,"Woman (cisgender)","Second year","No",1.5,2,2,2,3,3.5
+"S007",22,"Woman (cisgender)","Fourth year or later","No",10.4,2,2,1,2,1
+"S008",19,"Woman (cisgender)","First year","No",16.6,2,3,2,2,2.4
+"S009",20,"Woman (cisgender)","First year","Yes",9.6,2,2,2,2,1.7
+"S010",21,"Transgender man","Fourth year or later","No",7.5,2,3,3,4,4.5
+"S011",25,"Non-binary","Third year","Yes",13.8,4,3,3,2,2.7
+"S012",19,"Woman (cisgender)","Fourth year or later","Prefer not to answer",14,3,2,2,2,2.9
+"S013",24,"Woman (cisgender)","Third year","Yes",9.8,5,3,3,4,2.4
+"S014",19,"Non-binary","Second year","No",12.1,5,1,1,2,2.3
+"S015",18,"Man (cisgender)","Third year","No",22.1,3,1,1,2,1.7
+"S016",20,"Man (cisgender)","Third year","Yes",14.2,2,1,3,2,2.7
+"S017",24,"Woman (cisgender)","Second year","Yes",16.1,2,1,,2,3.3
+"S018",22,"Man (cisgender)","Second year","No",12.9,2,2,4,3,
+"S019",19,"Man (cisgender)","First year","Yes",21.3,3,4,2,4,2.5
+"S020",22,"Woman (cisgender)","Fourth year or later","No",24,2,5,5,5,2.6
+"S021",20,"Woman (cisgender)","Second year","Yes",17.2,2,4,2,3,2.8
+"S022",18,"Woman (cisgender)","Second year","Yes",13.9,3,2,2,2,2.2
+"S023",21,"Woman (cisgender)","Third year","Yes",12.6,2,3,3,2,3.5
+"S024",25,"Woman (cisgender)","First year","No",17.8,3,3,2,2,1
+"S025",27,"Man (cisgender)","First year","No",12.1,3,2,3,,3.1
+"S026",22,"Transgender woman","Fourth year or later","No",9.2,1,2,,3,1
+"S027",19,"Transgender man","First year","No",15.6,2,3,1,2,1.5
+"S028",18,"Woman (cisgender)","Third year","Yes",7.4,2,3,4,3,2.6
+"S029",20,"Woman (cisgender)","First year","Yes",12.6,2,1,2,3,2.3
+"S030",22,"Woman (cisgender)","Third year","No",14.4,2,2,2,1,3.7
+"S031",21,"Man (cisgender)","Fourth year or later","No",14.9,3,4,2,4,3.5
+"S032",19,"Non-binary","Fourth year or later","No",8.9,2,5,2,3,3.9
+"S033",20,"Woman (cisgender)","Second year","Yes",7.1,4,3,2,3,2.7
+"S034",19,"Genderqueer or gender non-conforming","Third year","Yes",16,5,5,4,4,3.3
+"S035",20,"Woman (cisgender)","Second year","Yes",6.7,2,3,3,3,3.3
+"S036",21,"Woman (cisgender)","First year","No",24.1,4,2,5,3,
+"S037",22,"Woman (cisgender)","Second year","Yes",9.4,3,4,4,3,1.8
+"S038",23,"Prefer not to answer","Third year","Prefer not to answer",12.4,4,4,4,5,4
+"S039",23,"Woman (cisgender)","Fourth year or later","Prefer not to answer",2.3,3,3,2,4,4.3
+"S040",20,"Transgender woman","First year","Prefer not to answer",8.2,5,4,5,5,2.7
+"S041",24,"Transgender man","Second year","No",7.4,4,2,3,4,3.2
+"S042",20,"Woman (cisgender)","Third year","No",3.8,2,2,1,3,1.4
+"S043",21,"Non-binary","Third year","No",11.2,3,4,3,3,2
+"S044",19,"Woman (cisgender)","Second year","Yes",9.4,2,2,2,1,1.9
+"S045",22,"Genderqueer or gender non-conforming","Second year","Yes",3.2,3,4,4,3,2.9
+"S046",19,"Prefer not to answer","Second year","No",13.9,5,,5,4,5
+"S047",23,"Non-binary","Second year","Yes",4.7,1,2,3,1,1.6
+"S048",23,"Prefer not to answer","First year","Prefer not to answer",8.5,4,2,3,3,4.1
+"S049",26,"Woman (cisgender)","Second year","Yes",13.2,4,4,4,2,3.8
+"S050",22,"Woman (cisgender)","Fourth year or later","Yes",17.1,2,2,3,3,2.1
+"S051",20,"Man (cisgender)","Third year","Yes",15.6,1,3,1,2,1.8
+"S052",19,"Woman (cisgender)","Third year","Prefer not to answer",8,2,3,3,,2.1
+"S053",19,"Non-binary","Second year","Yes",9.5,5,3,4,3,4.5
+"S054",19,"Man (cisgender)","Second year","Yes",4.1,2,3,3,3,2.1
+"S055",18,"Transgender woman","First year","Yes",15.2,1,2,2,4,1.8
+"S056",20,"Non-binary","First year","Yes",12.7,2,2,1,2,3.2
+"S057",23,"Woman (cisgender)","First year","No",17.6,2,3,4,2,1
+"S058",24,"Man (cisgender)","Second year","Yes",11.2,4,4,2,2,3.5
+"S059",19,"Non-binary","Fourth year or later","Yes",7.6,2,,2,1,2.1
+"S060",20,"Genderqueer or gender non-conforming","Second year","No",12.8,5,5,4,5,
+"S061",19,"Man (cisgender)","First year","Yes",0.4,4,3,4,3,4.1
+"S062",22,"Genderqueer or gender non-conforming","Third year","No",23,5,5,3,3,
+"S063",19,"Woman (cisgender)","Third year","No",2.9,3,3,3,4,2.7
+"S064",19,"Woman (cisgender)","Third year","No",18,3,3,4,4,2.2
+"S065",18,"Woman (cisgender)","First year","No",1.7,3,4,3,3,4
+"S066",19,"Genderqueer or gender non-conforming","Fourth year or later","No",1.5,4,3,4,4,3.6
+"S067",20,"Woman (cisgender)","First year","No",11.4,3,2,2,3,3.4
+"S068",,"Transgender woman","First year","No",4.6,3,2,4,4,4.9
+"S069",22,"Woman (cisgender)","Second year","Yes",10.2,5,4,5,4,4
+"S070",20,"Woman (cisgender)","First year","No",17.5,2,3,3,3,3.1
+"S071",18,"Woman (cisgender)","Fourth year or later","No",8,2,1,1,1,2.9
+"S072",24,"Man (cisgender)","Fourth year or later","Yes",7.7,5,5,3,4,4.6
+"S073",21,"Non-binary","Third year","Yes",11.4,4,4,3,3,2.9
+"S074",18,"Transgender woman","Third year","No",8.9,4,3,3,3,3.2
+"S075",21,"Man (cisgender)","First year","No",13.2,4,2,2,2,4.2
+"S076",19,"Man (cisgender)","Second year","Yes",17.6,2,4,4,3,3
+"S077",20,"Genderqueer or gender non-conforming","Second year","No",18.5,3,3,4,2,1.9
+"S078",23,"Genderqueer or gender non-conforming","First year","No",9.6,3,2,3,2,2.5
+"S079",20,"Man (cisgender)","Fourth year or later","Yes",16.4,3,5,4,5,4.5
+"S080",20,"Prefer not to answer","Third year","Yes",9.1,4,4,3,3,3.1
+"S081",18,"Woman (cisgender)","First year","Yes",3.7,3,3,2,3,2.5
+"S082",25,"Transgender man","Second year","Yes",10.2,2,1,2,1,3
+"S083",26,"Prefer not to answer","Second year","Yes",19.5,2,2,2,3,1.9
+"S084",22,"Man (cisgender)","Third year","No",7.1,2,2,2,4,1.6
+"S085",18,"Man (cisgender)","Third year","Yes",0,4,4,4,5,3.2
+"S086",25,"Genderqueer or gender non-conforming","Third year","Yes",14.8,,4,5,4,3
+"S087",19,"Man (cisgender)","Fourth year or later","No",16.7,4,5,4,3,3.8
+"S088",18,"Transgender woman","First year","Yes",14.6,3,3,3,4,2.8
+"S089",19,"Woman (cisgender)","First year","Yes",12,1,3,2,2,2.4
+"S090",19,"Man (cisgender)","Second year","Yes",13.6,3,5,3,3,3.4
+"S091",19,"Woman (cisgender)","Second year","No",21,3,3,4,3,2.7
+"S092",,"Woman (cisgender)","Second year","No",18.8,3,5,4,4,3.3
+"S093",20,"Woman (cisgender)","First year","No",9.9,1,3,3,4,2.4
+"S094",19,"Woman (cisgender)","Second year","Yes",12.2,4,2,4,3,3
+"S095",20,"Man (cisgender)","Third year","Yes",15.2,2,3,4,1,4.3
+"S096",20,"Woman (cisgender)","First year","No",10.3,2,2,2,2,2.5
+"S097",19,"Prefer not to answer","Second year","Yes",13.8,4,4,3,4,3.7
+"S098",23,"Man (cisgender)","Third year","No",14.9,3,5,3,3,3
+"S099",20,"Man (cisgender)","Second year","No",17.2,3,3,3,3,1.6
+"S100",21,"Prefer not to answer","First year","Prefer not to answer",17.9,3,4,4,4,4.4
+"S101",23,"Woman (cisgender)","Second year","No",9.2,2,3,4,4,4.6
+"S102",18,"Man (cisgender)","Third year","No",15.6,,4,4,3,4.3
+"S103",19,"Not listed (please specify): _____","Fourth year or later","No",0.3,4,5,4,4,3.7
+"S104",21,"Woman (cisgender)","First year","Yes",10.7,3,4,3,4,3.4
+"S105",27,"Woman (cisgender)","Second year","No",20,3,5,4,3,3.8
+"S106",23,"Prefer not to answer","Fourth year or later","No",9.8,4,5,3,5,4.6
+"S107",20,"Man (cisgender)","Third year","No",13,2,3,2,2,1
+"S108",20,"Man (cisgender)","Third year","No",16.9,3,4,3,4,3.2
+"S109",21,"Woman (cisgender)","Second year","No",11.4,3,3,3,4,2.6
+"S110",19,"Man (cisgender)","First year","No",4.7,1,3,3,2,2.9
+"S111",22,"Woman (cisgender)","Fourth year or later","No",15.2,,3,3,4,4.6
+"S112",19,"Woman (cisgender)","Third year","No",7.1,1,2,1,3,2.2
+"S113",21,"Woman (cisgender)","Second year","Yes",9.4,3,2,4,3,4.2
+"S114",20,"Woman (cisgender)","First year","No",16.8,3,2,3,3,3.5
+"S115",19,"Non-binary","First year","No",12.1,3,3,2,4,1.8
+"S116",19,"Man (cisgender)","Second year","Yes",12.2,3,,3,4,3.4
+"S117",22,"Woman (cisgender)","First year","No",14.9,3,2,2,2,2.7
+"S118",26,"Man (cisgender)","First year","Yes",19.7,2,4,2,3,3.1
+"S119",22,"Man (cisgender)","First year","No",16.6,2,2,1,1,3
+"S120",24,"Man (cisgender)","Second year","Yes",8,3,3,2,2,3.6
+"S121",18,"Non-binary","Second year","Yes",5.4,2,4,3,5,4.3
+"S122",23,"Man (cisgender)","Fourth year or later","No",13,5,4,3,3,3.5
+"S123",27,"Man (cisgender)","First year","Yes",19.7,3,4,4,4,3.2
+"S124",20,"Woman (cisgender)","Fourth year or later","No",22.1,1,4,1,3,1.6
+"S125",24,"Non-binary","Third year","No",11.1,4,4,4,4,4.6
+"S126",19,"Woman (cisgender)","Second year","No",16.8,3,4,2,3,2.8
+"S127",22,"Man (cisgender)","First year","Yes",16.8,1,2,1,2,2.1
+"S128",19,"Woman (cisgender)","First year","No",7.2,3,3,3,3,2.4
+"S129",19,"Transgender man","Third year","No",20.8,4,5,4,5,5
+"S130",20,"Woman (cisgender)","First year","Yes",15.1,2,5,3,3,2.5
+"S131",24,"Prefer not to answer","First year","No",5.8,2,2,1,2,1.9
+"S132",20,"Man (cisgender)","Third year","No",11.1,1,1,1,2,2.2
+"S133",,"Man (cisgender)","Fourth year or later","Yes",12.5,3,2,1,3,3
+"S134",18,"Man (cisgender)","First year","No",15,4,5,5,5,3
+"S135",20,"Woman (cisgender)","Fourth year or later","No",2.4,4,4,3,4,2.9
+"S136",23,"Transgender man","Fourth year or later","No",9.2,1,2,2,1,1.4
+"S137",21,"Woman (cisgender)","Second year","No",10.6,1,2,1,3,4
+"S138",22,"Woman (cisgender)","Second year","Yes",12.2,3,2,3,2,3.3
+"S139",20,"Woman (cisgender)","Second year","No",22.8,1,3,3,2,4.1
+"S140",18,"Woman (cisgender)","First year","No",6.7,2,3,4,4,3.9
+"S141",20,"Man (cisgender)","Second year","No",7.2,3,2,1,2,3.4
+"S142",20,"Man (cisgender)","Second year","No",6.2,2,,2,3,1.2
+"S143",20,"Prefer not to answer","Third year","Yes",12.9,2,4,4,3,2.9
+"S144",18,"Woman (cisgender)","First year","No",1,4,3,4,3,4
+"S145",19,"Woman (cisgender)","First year","Prefer not to answer",9.6,4,5,5,5,4.6
+"S146",21,"Woman (cisgender)","Fourth year or later","No",12.4,3,4,2,3,3.2
+"S147",19,"Man (cisgender)","Second year","No",18.9,3,2,2,3,4.7
+"S148",25,"Man (cisgender)","Fourth year or later","No",10.9,4,5,5,4,
+"S149",,"Man (cisgender)","Third year","Prefer not to answer",6.9,2,3,3,3,3.8
+"S150",19,"Woman (cisgender)","First year","No",13.6,3,3,2,3,3.1
+"S151",19,"Man (cisgender)","Third year","No",9.8,3,3,2,4,4
+"S152",23,"Transgender woman","Second year","No",13,4,4,,3,3.8
+"S153",24,"Non-binary","Third year","No",5.1,4,4,5,5,3.2
+"S154",18,"Man (cisgender)","Third year","Yes",12.5,2,2,2,4,1.1
+"S155",18,"Man (cisgender)","First year","No",14.8,3,5,4,4,1.8
+"S156",22,"Man (cisgender)","First year","No",5.6,3,4,3,2,
+"S157",23,"Man (cisgender)","Fourth year or later","Prefer not to answer",17.8,5,4,2,4,3.3
+"S158",22,"Man (cisgender)","Fourth year or later","No",17.1,3,2,2,2,3.1
+"S159",25,"Woman (cisgender)","Fourth year or later","Yes",13.6,2,4,3,3,2.7
+"S160",19,"Man (cisgender)","Second year","No",12.9,4,2,3,3,3.7
+"S161",20,"Woman (cisgender)","Second year","Yes",17.2,4,4,2,1,3.2
+"S162",21,"Woman (cisgender)","Third year","No",17.2,5,5,5,5,3.2
+"S163",19,"Woman (cisgender)","Second year","No",13.3,1,1,1,2,1.7
+"S164",26,"Woman (cisgender)","Second year","Prefer not to answer",8.1,3,4,4,4,3.9
+"S165",18,"Man (cisgender)","Fourth year or later","Yes",8.1,2,5,2,1,3.4
+"S166",20,"Man (cisgender)","Fourth year or later","No",18.3,3,1,,2,2.6
+"S167",22,"Woman (cisgender)","Third year","Yes",18.3,4,4,5,4,2.7
+"S168",18,"Man (cisgender)","Second year","Yes",14.5,5,4,4,4,3.8
+"S169",20,"Woman (cisgender)","Fourth year or later","Yes",4.5,2,4,5,3,3.8
+"S170",18,"Woman (cisgender)","Third year","Yes",7.6,4,3,4,3,1.9
+"S171",23,"Woman (cisgender)","First year","No",14.5,2,1,1,,1.4
+"S172",22,"Woman (cisgender)","First year","Yes",8.8,1,1,1,2,3.8
+"S173",19,"Genderqueer or gender non-conforming","Third year","Yes",12.1,3,2,3,3,1.9
+"S174",19,"Genderqueer or gender non-conforming","First year","No",9,2,5,4,3,3.8
+"S175",19,"Woman (cisgender)","Second year","No",10.4,3,4,2,3,3.3
+"S176",21,"Man (cisgender)","First year","Yes",9.4,3,4,4,4,3.9
+"S177",23,"Man (cisgender)","Second year","Yes",10.7,2,2,2,2,2.7
+"S178",21,"Not listed (please specify): _____","Second year","No",11.4,3,5,4,4,3.2
+"S179",22,"Woman (cisgender)","Fourth year or later","Yes",14.7,1,2,1,2,1.3
+"S180",25,"Woman (cisgender)","Fourth year or later","No",12.2,4,4,3,2,2.8
+"S181",25,"Man (cisgender)","First year","No",19.1,1,3,3,2,3.7
+"S182",20,"Man (cisgender)","Second year","No",8.3,4,3,2,4,3.6
+"S183",23,"Man (cisgender)","Third year","No",5.2,2,2,4,5,4.6
+"S184",21,"Woman (cisgender)","Fourth year or later","Yes",12,4,3,3,2,3.3
+"S185",20,"Woman (cisgender)","Third year","Yes",0,2,4,4,4,2.9
+"S186",21,"Woman (cisgender)","Third year","Yes",13.8,4,4,3,3,3.8
+"S187",20,"Woman (cisgender)","Second year","No",9.6,4,4,5,5,3.9
+"S188",19,"Man (cisgender)","Fourth year or later","No",5.3,2,2,3,1,1
+"S189",24,"Woman (cisgender)","Third year","No",13.1,2,2,2,3,1.9
+"S190",20,"Woman (cisgender)","Fourth year or later","Yes",16.7,2,3,4,4,5
+"S191",18,"Woman (cisgender)","Third year","Yes",6.9,3,3,2,3,1.7
+"S192",23,"Genderqueer or gender non-conforming","First year","Prefer not to answer",10.4,4,3,2,3,3.7
+"S193",20,"Prefer not to answer","Second year","No",0.2,3,4,3,3,2.9
+"S194",26,"Woman (cisgender)","First year","Yes",11.3,2,3,3,2,1.5
+"S195",20,"Woman (cisgender)","Third year","Yes",14.1,2,4,3,1,3.1
+"S196",25,"Not listed (please specify): _____","Second year","No",17.2,3,5,2,3,5
+"S197",22,"Man (cisgender)","Third year","No",12.6,3,2,3,1,3.2
+"S198",22,"Woman (cisgender)","Fourth year or later","No",14.2,3,2,2,2,2.8
+"S199",19,"Woman (cisgender)","Second year","Yes",9.4,3,3,3,3,2.9
+"S200",24,"Man (cisgender)","Second year","No",8.6,5,3,3,4,4.4
