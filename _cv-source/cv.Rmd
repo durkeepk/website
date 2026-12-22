@@ -37,6 +37,12 @@ header-includes:
       \marginnote{\scriptsize #2}[-1em]%
       #1\enspace #3\par
     }
+    % Tighten vertical rhythm so the CV packs onto fewer pages.
+    % Deferred: the template loads parskip and titlesec after this block.
+    \AtBeginDocument{%
+      \setlength{\parskip}{3.5pt plus 1pt minus 0.5pt}%
+      \titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{3pt plus 1pt minus 1pt}%
+    }
 ---
 
 
@@ -88,6 +94,8 @@ B.A., Psychology, \textit{California State University, Fullerton} \hfill \textco
 
 
 \textcolor{light-gray}{Peer Reviewed Articles}
+
+\pubitem{31.}{\faBarChart\faPencil\\\textsuperscript{\faDatabase\faFileCodeO}}{Sell, A. N., \me, Lukaszewski, A. W., Sznycer, D., … \textit{and 28 additional authors} (2027). \href{https://doi.org/10.1016/j.evolhumbehav.2026.107014}{Judgments of Fighting Ability Account for Most of the Variance in Men’s Physical Attractiveness: Evidence from 16 Societies. \textit{Evolution and Human Behavior}.}}
 
 \pubitem{30.}{\faLightbulbO\faBarChart\faPencil\\\textsuperscript{\faCheckCircle\faDatabase\faFileCodeO}}{Nichols, R., Wagoner, J., \me, Maltos, L. (2026). \href{https://doi.org/10.1007/s12110-026-09536-x}{Coalitional Formidability and Kinship Across Three Cultures. \textit{Human Nature}.}}
 
@@ -148,8 +156,6 @@ B.A., Psychology, \textit{California State University, Fullerton} \hfill \textco
 \pubitem{2.}{\faBarChart\faPencil}{\me, Polo, P., Munoz-Reyes, J. A., Rodriguez-Ruiz, C., Losada-Perez, M., Fernandez-Martinez, A. B., Turiegano, E., Buss, D. M., Pita, M. (2019). \href{https://journals.sagepub.com/doi/pdf/10.1177/1474704919852918}{Men’s bodily attractiveness: Muscles as fitness indicators. \textit{Evolutionary Psychology}.}}
 
 \pubitem{1.}{\faLightbulbO\faTable\faBarChart\faPencil\\\textsuperscript{\faDatabase}}{\me\textsuperscript{\faUnsorted}, Goetz, A. T.\textsuperscript{\faUnsorted}, Lukaszewski, A. W. (2018). \href{http://www.pdurkee.com/files/pubs/DurkeeGoetzLukaszewski_2018.pdf}{Formidability assessment mechanisms: Examining their speed and automaticity. \textit{Evolution and Human Behavior}.}}
-
-\newpage
 
 \textcolor{light-gray}{Edited Volume Contributions}
 
