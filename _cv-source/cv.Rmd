@@ -89,6 +89,8 @@ B.A., Psychology, \textit{California State University, Fullerton} \hfill \textco
 
 \textcolor{light-gray}{Peer Reviewed Articles}
 
+\pubitem{30.}{\faLightbulbO\faBarChart\faPencil\\\textsuperscript{\faCheckCircle\faDatabase\faFileCodeO}}{Nichols, R., Wagoner, J., \me, Maltos, L. (2026). \href{https://doi.org/10.1007/s12110-026-09536-x}{Coalitional Formidability and Kinship Across Three Cultures. \textit{Human Nature}.}}
+
 \pubitem{29.}{\faPencil}{Lewis, D. M. G., Lukaszewski, A. W., \me, Sell, A. N., Sznycer, D., Buss, D. M., Al-Shawaf, L., Dale, S. P. (2026). \href{https://doi.org/10.1016/j.evolhumbehav.2026.106981}{Applying an Adaptationist Framework to Personality Science: Jealousy as a Mechanistic Basis of Emotionality. \textit{Evolution and Human Behavior}.}}
 
 \pubitem{28.}{\faBarChart\\\textsuperscript{\faDatabase\faFileCodeO}}{Tyner, A. H., Abatayo, A. L., Daley, M., Field, S., Fox, N., Haber, N. A., Hahn, K. M., Kline Struhl, M., Mawhinney, B., Miske, O., Silverstein, P., Soderberg, C. K., Stankov, T., … \textit{280 alphabetically-listed contributors including} \me, … Nosek, B. A., \& Errington, T. M. (2026). Investigating the replicability of the social and behavioral sciences. \textit{Nature.}}
@@ -174,6 +176,8 @@ B.A., Psychology, \textit{California State University, Fullerton} \hfill \textco
 ^\textdagger^ ^=^ ^Undergraduate^ ^Mentee^
 
 \textcolor{light-gray}{Invited Talks}
+
+\pubitem{16.}{}{\me{} (December, 2026). \textit{Prediction and Causal Inference as Subtasks of Adaptive Problems}. Talk given to the Center for Evolutionary Psychology (CEP) at UC Santa Barbara.}
 
 \pubitem{15.}{}{\me{} (October, 2025). \textit{Prediction and Causal Inference as Subtasks of Adaptive Challenges}. Talk given to the Center for the Study of Human Nature, CSU Fullerton.}
 
