@@ -9,7 +9,8 @@ project:
     - research.qmd
     - cv.qmd
     - resources.qmd
-    - r-workshop.qmd
+    # Hidden for now: uncomment to put the workshop page back on the site.
+    # - r-workshop.qmd
     - r-intro.qmd
     - 404.qmd
   resources:
